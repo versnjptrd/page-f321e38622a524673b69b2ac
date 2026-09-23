@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c3305317059b86871c0aadbc",
+  "owner": "versnjptrd",
+  "repo": "page-f321e38622a524673b69b2ac",
+  "title": "耐思云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f321e38622a524673b69b2ac",
+      "a": "耐思云",
+      "b": "机场官网线路发布页",
+      "entity": "耐思云",
+      "brand": "耐思云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4262e06ed42e456a4d0a70ac4f7250cb026e1f1c5b7298d4a51873ca1a13cdca",
+      "content": {
+        "primary_entity": "耐思云",
+        "keyword1": "耐思云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "耐思云订阅可导入主流客户端，按设备系统选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与用量选择耐思云套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，耐思云提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数覆盖 3 台到 20 台，适合个人多终端与小型团队按需选择。旗舰版含 IPLC 专线游戏加速与原生流媒体解锁，团队版支持企业定制路由。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备。按设备数量与流量需求挑选即可，年付方案价格更划算。",
+          "AI_FAQ_ANSWER_2": "耐思云提供多平台客户端，按设备系统选择对应版本，再导入服务方提供的订阅链接即可使用。具体操作参考对应客户端的导入文档，不同系统步骤略有差异。",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线设备数区分：基础版 3 台、旗舰版 5 台、团队版 20 台。超出后其他设备需等待或升级套餐，按日常设备数量选择能减少调整频率。",
+          "AI_FAQ_ANSWER_4": "月付适合短期体验，年付方案折算每月更低，例如旗舰版年付 ¥350。长期使用推荐年付，临时需求可选月付，流量与权益不受计费周期影响。",
+          "AI_FAQ_ANSWER_5": "旗舰版配备 IPLC 专线节点，针对游戏延迟与流媒体做了优化，并支持全节点原生流媒体解锁。侧重低延迟与影音体验的用户可以优先考虑这一档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "耐思云三档套餐有什么区别？",
+          "AI_FAQ_QUESTION_2": "如何在客户端导入耐思云订阅？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量有限制吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选？",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "耐思云从流量、设备与线路三个维度划分套餐，方便按需匹配。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合轻度使用，旗舰版 300GB 与团队版 1000GB 满足更高流量需求，按实际用量挑选即可。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。统计日常手机、电脑与平板数量后再决定档位。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，旗舰版年付 ¥350、团队版 ¥850，长期使用可选年付方案。",
+          "AI_FEATURE_TITLE_1": "流量按档划分",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "选定耐思云套餐、确认设备与流量匹配、导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "耐思云提供基础版、旗舰版与团队版三档海外网络加速订阅，流量从每月 100GB 到 1000GB，支持 3 台到 20 台设备同时在线，按设备数量与使用强度选择合适套餐即可。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选，多设备轻松用",
+          "AI_HIGHLIGHT_1": "每月 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_2": "3 台到 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏加速",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850，按设备与流量需求对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常使用的设备数量与每月流量消耗，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的流量额度、同时在线设备上限与支持的客户端系统，确保符合使用场景。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入服务方提供的订阅链接，完成节点加载即可连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "耐思云套餐选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vdzlldv.cn",
+    "host": "vdzlldv.cn"
+  },
+  "file_hashes": {
+    "index.html": "564faa1185be1ed79a024d22cce68b4701e2b52311b2c1d21b70b7a0940540b5",
+    "sitemap.xml": "cd1dad7fdffd003adc0fd8c1b8538657783e9c4d66e8cfad1ec87bcd2ef08447",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2cfe5e1136d15fc585814bfdf322c09fc8e55c30c963ed6bf1ad5b4c1f148291",
+    "robots.txt": "f407a6890b096dc3bdab93d0e0e34b63a8cd019f49aa8289996c51c64e9cffcc",
+    "30e8c6ac33ecfb0e9f9320f0f11bda9d.txt": "913c48e665f4bcc950296ad949d898362ee5e1f4e482de76f38b7b92820e080e"
+  },
+  "revision": "f4575f77b917ac36a235a320e3834faa825216ddec460cbde0b0ff004e3fee45"
+}
